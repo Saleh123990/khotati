@@ -1,0 +1,1 @@
+import{I as e,J as t,K as n,O as r,Ot as i,U as a,at as o,gt as s,kt as c}from"./CG2BSRen.js";var l=t(`<b> </b>`);function u(t,u){c(u,!0);var d=l(),f=o(d,!0);s(()=>{r(d,1,e([``,`one`,`two`,`three`][u.n]),`svelte-e1zuma`),a(f,u.n||`–`)}),n(t,d),i()}export{u as t};
