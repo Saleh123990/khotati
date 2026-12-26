@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="theme-color" content="#eef2f3" />
+		<meta name="description" content="مؤقت تمارين مجاني يعمل بدون إنترنت" />
+		<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="./icon-180.png" />
+		<link rel="manifest" href="./manifest.webmanifest" />
+		<script>
+			// Before the first paint, so a dark phone never flashes white.
+			(() => {
+				let t;
+				try { t = JSON.parse(localStorage.getItem('khotati.prefs') || '{}').theme; } catch { /* default: follow the phone */ }
+				const dark = t === 'dark' || t === 'black' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+				document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+				document.documentElement.toggleAttribute('data-black', t === 'black');
+				if (dark) document.querySelector('meta[name=theme-color]').content = t === 'black' ? '#000' : '#11161c';
+			})();
+		</script>
+		<link href="./_app/immutable/entry/start.BYuk3KHF.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Tajvzt7p.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/8iHPS6JP.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/paNFMtRc.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CG2BSRen.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Bbkvzshl.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DGFhSKOt.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.CH4mrL9y.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.CmMPzmxZ.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/P3Pd_6ND.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/EO4UtFrM.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BW2WCHi_.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CGFiM-zD.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BLhLUKOe.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/uag-MpxP.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BwbQmFVo.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DE0tYCWq.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/8.B0jEwn8k.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CMfz6a9Z.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DKEAuhqX.js" rel="modulepreload">
+		
+		<link href="./_app/immutable/assets/Barbell.BhCAA_58.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Figure.Dh2QzyY_.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/0.DqV4ea_-.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Header.CXJx474Q.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Stairs.stxXBHdJ.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/8.SlVmS5BL.css" rel="stylesheet">
+	</head>
+	<body>
+		<div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[-1--><!--]--><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_18th0mo = {
+						base: new URL(".", location).pathname.slice(0, -1),
+						version: "1798317396784",
+						assets: "/khotati"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("./_app/immutable/entry/start.BYuk3KHF.js").then(async (kit) => {
+						kit.init(__sveltekit_18th0mo);
+						const app = await import("./_app/immutable/entry/app.CH4mrL9y.js");
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = './service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+	</body>
+</html>
