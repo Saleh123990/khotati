@@ -1,0 +1,1 @@
+import{n,st as t}from"./CG2BSRen.js";import{n as e}from"./paNFMtRc.js";import{c as r}from"./BuVf9myQ.js";var i=t({day:``,fill:{}});async function a(){let t=r,{kind:a,day:o}=t.run;i.fill=a===`fortime`?{time:t.timeUp?null:Math.max(1,Math.floor(t.workout))}:a===`amrap`||a===`emom`?{rounds:t.done}:{},i.day=o,t.close(),await e(`${n(`/today`)}?d=${o}`)}export{a as n,i as t};

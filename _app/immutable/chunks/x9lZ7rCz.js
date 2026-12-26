@@ -1,0 +1,1 @@
+import{At as e}from"./CG2BSRen.js";e();
