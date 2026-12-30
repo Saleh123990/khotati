@@ -45,6 +45,9 @@
 
 في هذا المستودع ملفات الموقع الجاهزة فقط، وليس الكود المصدري.
 
+## من صنعه
+صنع هذا البرنامج صالح (Saleh123990) بالتعاون مع Claude، نموذج الذكاء الاصطناعي من شركة Anthropic. الفكرة والقرارات والتجربة لصالح، والكود كُتب بمساعدة Claude. المشروع مستقل، وليس منتجا من Anthropic ولا معتمدا منها.
+
 © 2026 صالح النعيمي. جميع الحقوق محفوظة. التفاصيل في ملف [LICENSE](LICENSE).
 
 </div>
@@ -52,3 +55,5 @@
 ---
 
 **Khotati** is a free app for one gym: a workout timer, the workout of the day, attendance and results, in Arabic and English. [Open it](https://saleh123990.github.io/khotati/) and choose English in the settings. This repository holds the built site only.
+
+Made by Saleh (Saleh123990) together with Claude, Anthropic's AI model. The idea, the decisions and the testing are Saleh's; the code was written with Claude's help. This is an independent project, not a product of Anthropic and not endorsed by it.
